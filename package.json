@@ -1,0 +1,28 @@
+{
+  "name": "password-manager-mobile",
+  "version": "1.0.0",
+  "description": "Secure Password Manager Mobile App with React Native",
+  "main": "index.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.74.1",
+    "react-native-encrypted-storage": "^4.0.3",
+    "react-native-biometrics": "^3.0.1",
+    "@react-native-async-storage/async-storage": "^1.23.1",
+    "react-native-vector-icons": "^10.1.0",
+    "crypto-js": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.79",
+    "@types/react-native": "^0.73.0",
+    "@types/crypto-js": "^4.2.2",
+    "typescript": "^5.4.5",
+    "jest": "^29.7.0"
+  }
+}
